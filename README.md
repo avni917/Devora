@@ -1,63 +1,74 @@
 # Devora – Your Devices, All in One Place
 
-**Devora** is an AI-assisted device management and repair intelligence platform that helps people keep track of their electronic devices, manage warranties, understand device problems, and maintain repair records in one place.
+**Devora** is a consumer-first, brand-independent device ownership and repair intelligence platform. It aims to help people manage their electronic devices, keep track of warranties and documents, understand common device issues, and maintain repair records — all in one place.
 
 ## The Problem
 
-Managing electronic devices often becomes difficult over time. Purchase invoices and warranty documents get misplaced, warranty expiry dates are forgotten, and users may struggle to understand device problems or evaluate repair options.
-Repair information is also scattered across different service centres, making it difficult to maintain a complete history of a device.
-**Devora aims to bring these things together in one platform**, helping users make more informed decisions about maintaining and repairing their devices.
+Owning electronic devices comes with responsibilities that are often difficult to manage. Purchase invoices get misplaced, warranty expiry dates are forgotten, and users may not know what to do when a device develops a problem.
+
+Repair information is also scattered across different service centres, making it difficult to maintain a proper record of a device's service history.
+
+Devora aims to bring these activities together in one platform, giving users a more organised way to manage their devices throughout their ownership journey.
 
 ## Target Users
 
-Devora is designed for smartphone, laptop, tablet, and other electronic device owners who want an easier way to manage their devices, keep track of warranties, understand common technical issues, and maintain their repair history.
+Devora is designed primarily for:
 
-## Planned Features
+- **Device Owners:** People who own smartphones, laptops, tablets and other electronic devices and want to manage their device information, warranties and repair history.
+- **Repair Providers:** Individual technicians and repair shops who may want to make their services discoverable to device owners.
 
-1. **Digital Device Passport:** Register multiple devices and maintain their basic information, purchase details, and ownership records in one place.
+## Core Features
 
-2. **Warranty & Document Manager:** Store purchase invoices and warranty documents, track warranty periods, and receive reminders before warranties expire.
+1. **Digital Device Passport:** Register and manage multiple electronic devices, including their purchase details and important device information.
+2. **Warranty and Document Management:** Keep invoices and warranty documents organised and track warranty expiry dates.
+3. **AI-Assisted Troubleshooting:** Describe a device issue and receive possible causes and safe preliminary troubleshooting suggestions.
+4. **Repair History:** Maintain a chronological record of repairs and service details, including repairs performed outside the platform.
+5. **Repair Provider Discovery:** Explore repair providers and available service information to make more informed repair decisions.
 
-3. **AI-Powered Repair Assistant:** Describe a device problem and receive possible causes, safe preliminary troubleshooting steps, and a structured repair report.
+## Technology Stack
 
-4. **Repair History & Provider Discovery:** Discover repair service providers, explore available information, and maintain a chronological record of repairs, including repairs performed offline.
-
-## Tech Stack
-
-| Component | Technology |
+| Area | Technology |
 |---|---|
-| Frontend | Next.js, React, Tailwind CSS |
-| Backend | Node.js, Express.js |
-| Database | PostgreSQL |
-| ORM | Prisma |
-| Authentication | JWT, bcrypt |
-| AI Integration | Google Gemini API |
-| Frontend Deployment | Vercel |
-| Backend Deployment | Render |
+| Frontend | Next.js, React, TypeScript |
+| Styling | Tailwind CSS |
+| Backend (planned) | Node.js, Express.js |
+| Database (planned) | PostgreSQL |
+| ORM (planned) | Prisma |
+| Authentication (planned) | JWT, bcrypt |
+| AI Integration (planned) | Google Gemini API |
+| Version Control | Git and GitHub |
+
+*The backend, database, authentication and AI integrations are part of the planned architecture and are not yet implemented.*
+
+## Current Development Status
+
+The project is currently in its frontend development stage.
+
+### What works today
+
+- Responsive landing page.
+- Owner and technician login page layouts.
+- Signup page layouts for device owners, individual technicians and repair shops.
+- Device owner dashboard UI.
+- My Devices page UI.
+- Reusable frontend components such as Navbar, Hero, Card and Footer.
+- Shared owner dashboard layout components, including sidebar, topbar and mobile navigation.
+
+### Still in development
+
+- Backend APIs and database integration.
+- Functional user authentication.
+- Device registration and data management.
+- Warranty tracking and reminder functionality.
+- AI-assisted troubleshooting integration.
+- Repair history management and provider discovery functionality.
+
+The current frontend uses placeholder data in some sections. The presence of a page or interface does not mean its backend functionality is already available.
 
 ## Getting Started
 
-### Prerequisites
-
-Make sure you have the following installed:
-
-- Node.js (LTS version)
-- npm
-- PostgreSQL
-- Git
-
-## Current Status
-
-**Project Stage: Planning and Initial Setup**
-
-- Project concept and problem statement defined.
-- Target users and core features identified.
-- Product requirements documented.
-- Technology stack selected.
-- GitHub repository and development environment setup are in progress.
-
-The application is not yet fully implemented. Features listed above are planned and will be developed incrementally.
+To run the current frontend locally, follow the instructions in the [Frontend README](./frontend/README.md).
 
 ## Project Vision
 
-Devora aims to make device ownership easier by bringing device information, warranty management, AI-assisted troubleshooting, and repair history together in one accessible platform.
+Devora aims to make device ownership simpler and more organised by bringing device information, warranty management, troubleshooting assistance and repair history into one accessible platform.
