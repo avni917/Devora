@@ -1,6 +1,4 @@
-
 import Link from "next/link";
-
 type CardProps = {
   title: string;
   description: string;
@@ -8,7 +6,6 @@ type CardProps = {
   href?: string;
   linkText?: string;
 };
-
 export default function Card({
   title,
   description,
@@ -21,9 +18,7 @@ export default function Card({
       {label && (
         <span className="mb-5 w-fit font-mono text-xs uppercase tracking-widest text-[#737373]">
           {label}
-        </span>
-      )}
-
+        </span>)}
       <h3 className="mb-3 text-xl font-semibold tracking-tight text-[#1B1C1C]">
         {title}
       </h3>
@@ -31,12 +26,10 @@ export default function Card({
       <p className="flex-1 text-sm leading-7 text-[#737373]">
         {description}
       </p>
-
       {href && linkText && (
         <Link
           href={href}
-          className="mt-6 w-fit text-sm font-semibold text-[#1B1C1C] transition-colors hover:text-[#737373]"
-        >
+          className="mt-6 w-fit text-sm font-semibold text-[#1B1C1C] transition-colors hover:text-[#737373]">
           {linkText} →
         </Link>
       )}

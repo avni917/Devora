@@ -137,10 +137,7 @@ export default function Home() {
       <Navbar />
 
       <main>
-        {/* 1. Hero */}
         <Hero />
-
-        {/* 2. Explore Devora */}
         <section
           id="features"
           className="scroll-mt-20 border-b border-[#C4C7C7] bg-[#F5F3F3]"
@@ -185,7 +182,6 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 3. Two User Experiences */}
         <section
           id="experiences"
           className="scroll-mt-20 border-b border-[#C4C7C7] bg-[#FBF9F9]"
@@ -203,7 +199,6 @@ export default function Home() {
             </div>
 
             <div className="grid grid-cols-1 items-stretch gap-6 md:grid-cols-2">
-              {/* Device Owners */}
               <article className="flex h-full flex-col justify-between gap-8 rounded-md border border-[#C4C7C7] bg-white p-6 sm:p-8">
                 <div className="flex flex-col gap-7">
                   <div className="flex min-h-[180px] flex-col justify-between border border-[#C4C7C7] bg-[#EFEDED] p-4">
@@ -223,7 +218,6 @@ export default function Home() {
                     </div>
                     <div className="h-8 border border-[#C4C7C7] bg-white" />
                   </div>
-
                   <div>
                     <h3 className="text-2xl font-semibold">
                       For Device Owners
@@ -233,7 +227,6 @@ export default function Home() {
                       history and discover reliable repair services.
                     </p>
                   </div>
-
                   <ul className="flex flex-col gap-3 text-sm">
                     {[
                       "Manage multiple devices.",
@@ -250,16 +243,8 @@ export default function Home() {
                     ))}
                   </ul>
                 </div>
-
-                <Link
-                  href="/login"
-                  className="inline-flex min-h-10 w-fit items-center justify-center border border-[#747878] px-5 py-2 text-sm font-semibold transition-colors hover:bg-[#F5F3F3]"
-                >
-                  Explore Owner Experience
-                </Link>
               </article>
 
-              {/* Technicians */}
               <article className="flex h-full flex-col justify-between gap-8 rounded-md border border-[#C4C7C7] bg-white p-6 sm:p-8">
                 <div className="flex flex-col gap-7">
                   <div className="flex min-h-[180px] flex-col justify-between border border-[#C4C7C7] bg-[#EFEDED] p-4">
@@ -280,7 +265,6 @@ export default function Home() {
                       <div className="h-6 border border-[#C4C7C7] bg-white" />
                     </div>
                   </div>
-
                   <div>
                     <h3 className="text-2xl font-semibold">For Technicians</h3>
                     <p className="mt-3 text-sm leading-6 text-[#444748]">
@@ -288,7 +272,6 @@ export default function Home() {
                       and manage customer repair enquiries.
                     </p>
                   </div>
-
                   <ul className="flex flex-col gap-3 text-sm">
                     {[
                       "Create a technician or repair shop profile.",
@@ -306,18 +289,11 @@ export default function Home() {
                   </ul>
                 </div>
 
-                <Link
-                  href="/login"
-                  className="inline-flex min-h-10 w-fit items-center justify-center border border-[#747878] px-5 py-2 text-sm font-semibold transition-colors hover:bg-[#F5F3F3]"
-                >
-                  Explore Technician Experience
-                </Link>
               </article>
             </div>
           </div>
         </section>
 
-        {/* 4. How Devora Works */}
         <section
           id="how-it-works"
           className="border-b border-[#C4C7C7] bg-[#F5F3F3]"
@@ -326,10 +302,8 @@ export default function Home() {
             <h2 className="text-3xl font-bold sm:text-4xl">
               Getting Started Is Simple.
             </h2>
-
             <div className="relative grid grid-cols-1 gap-5 md:grid-cols-4">
               <div className="absolute left-10 right-10 top-[34px] hidden h-px bg-[#C4C7C7] md:block" />
-
               {steps.map((step) => (
                 <article
                   key={step.number}
@@ -355,13 +329,10 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 5. About Devora */}
         <section
           id="about"
-          className="scroll-mt-20 border-b border-[#C4C7C7] bg-[#FBF9F9]"
-        >
+          className="scroll-mt-20 border-b border-[#C4C7C7] bg-[#FBF9F9]">
           <div className="mx-auto grid max-w-[1240px] grid-cols-1 items-center gap-10 px-5 py-16 sm:px-8 md:px-12 md:py-24 lg:grid-cols-2 lg:px-0">
-            {/* Ecosystem diagram */}
             <div className="flex min-h-[320px] flex-col items-center justify-center gap-8 rounded-md border border-[#C4C7C7] bg-[#EFEDED] p-6 sm:p-10">
               <span className="font-mono text-xs text-[#444748]">
                 [ Connected Device Ecosystem Diagram ]
@@ -374,8 +345,7 @@ export default function Home() {
                 ].map((item) => (
                   <div
                     key={item.label}
-                    className="flex flex-col items-center gap-3 border border-[#C4C7C7] bg-white p-3 sm:p-5"
-                  >
+                    className="flex flex-col items-center gap-3 border border-[#C4C7C7] bg-white p-3 sm:p-5">
                     <span className="material-symbols-outlined text-2xl">
                       {item.icon}
                     </span>
@@ -386,13 +356,10 @@ export default function Home() {
                 ))}
               </div>
             </div>
-
-            {/* About text */}
             <div className="flex flex-col gap-6">
               <h2 className="text-3xl font-bold leading-tight sm:text-4xl">
                 Making Device Ownership Simpler and Smarter.
               </h2>
-
               <p className="text-base leading-7 text-[#444748]">
                 Device information, warranties and repair records are often
                 scattered across invoices, emails and service centres. Devora
@@ -400,7 +367,6 @@ export default function Home() {
                 platform, helping people make more informed decisions about
                 maintaining their devices.
               </p>
-
               <ul className="flex flex-col gap-3">
                 {[
                   { icon: "layers", text: "Brand-independent platform." },
@@ -415,8 +381,7 @@ export default function Home() {
                 ].map((item) => (
                   <li
                     key={item.text}
-                    className="flex items-center gap-3 border border-[#C4C7C7] bg-[#F5F3F3] p-3 text-sm"
-                  >
+                    className="flex items-center gap-3 border border-[#C4C7C7] bg-[#F5F3F3] p-3 text-sm">
                     <span className="material-symbols-outlined">
                       {item.icon}
                     </span>
@@ -427,35 +392,28 @@ export default function Home() {
             </div>
           </div>
         </section>
-
-        {/* 6. Final CTA */}
         <section
           id="cta"
-          className="border-b border-[#C4C7C7] bg-[#E9E8E7]"
-        >
+          className="border-b border-[#C4C7C7] bg-[#E9E8E7]">
           <div className="mx-auto flex max-w-[1240px] flex-col items-center gap-6 px-5 py-16 text-center sm:px-8 md:px-12 md:py-24 lg:px-0">
             <h2 className="max-w-2xl text-3xl font-bold leading-tight sm:text-4xl">
               Take Control of Your Device Journey.
             </h2>
-
             <p className="max-w-xl text-base leading-7 text-[#444748]">
               Start organising your devices, tracking warranties and finding
               the right repair support with Devora.
             </p>
-
             <div className="flex flex-wrap items-center justify-center gap-3">
               <Link
-                href="/login"
+                href="/signup/owner"
                 className="inline-flex min-h-10 items-center justify-center border border-[#111111] bg-[#111111] px-6 py-3 text-sm font-semibold !text-white hover:bg-[#262626]"
               >
                 Get Started
               </Link>
-
               <button
                 type="button"
                 disabled
-                className="inline-flex cursor-not-allowed items-center gap-2 rounded-full border border-[#E5E2E2] px-6 py-3 text-sm font-medium text-[#737373] opacity-70"
-              >
+                className="inline-flex cursor-not-allowed items-center gap-2 rounded-full border border-[#E5E2E2] px-6 py-3 text-sm font-medium text-[#737373] opacity-70">
                 <span className="material-symbols-outlined text-lg">
                   download
                 </span>
@@ -465,7 +423,6 @@ export default function Home() {
           </div>
         </section>
       </main>
-
       <Footer />
     </>
   );
